@@ -2,7 +2,7 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const { URL } = require("url");
-const ROOT = __dirname, PUBLIC = path.join(ROOT, "public");
+const ROOT = __dirname, PUBLIC = ROOT;
 const DB = path.join(ROOT, "data.json");
 const seed = {
   products: [
